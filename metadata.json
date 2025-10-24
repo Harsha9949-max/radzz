@@ -1,0 +1,8 @@
+{
+  "name": "Copy of RADZZ",
+  "description": "An AI-powered friend that can perform a variety of activities, from editing images and generating videos to having real-time voice conversations and searching the web.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
